@@ -11,6 +11,10 @@ error: Attempt to recreate a file for type com.sesacthon.foreco.trash.entity.QTr
 error: Attempt to recreate a file for type com.sesacthon.foreco.category.entity.QCategory
 ```
 
+```
+Annotation processor '' not found
+```
+
 ## 👀 실패 원인
 CI 과정에서 엔티티의 Q클래스가 이미 생성된 부분에 대한 에러였습니다.
 build.gradle 파일에서 querydsl 관련 설정에 문제가 있다는 걸 파악했습니다.
